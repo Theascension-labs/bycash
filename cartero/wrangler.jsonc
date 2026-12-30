@@ -1,0 +1,10 @@
+{
+  // Cómo se sube el cartero a Cloudflare: sin almacén, sin registros y sin ajustes secretos.
+  "name": "bycash-cartero",
+  "main": "cartero.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": { "DESDE": "https://bycash.theascension-group.com" }
+}
